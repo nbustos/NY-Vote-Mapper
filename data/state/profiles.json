@@ -1868,6 +1868,10 @@
     "role": ""
    }
   ],
+  "birth": {
+   "date": "1957-01-01",
+   "precision": 9
+  },
   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Official%20NYS%20Senate%20portrait%20of%20Senator%20May.png?width=360",
   "photoPage": "https://commons.wikimedia.org/wiki/File:Official%20NYS%20Senate%20portrait%20of%20Senator%20May.png"
  },
