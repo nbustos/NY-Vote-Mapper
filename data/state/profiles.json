@@ -1619,7 +1619,13 @@
     "name": "Local Government",
     "role": ""
    }
-  ]
+  ],
+  "birth": {
+   "date": "1987-10-18",
+   "precision": 11
+  },
+  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Skoufis.jpg?width=360",
+  "photoPage": "https://commons.wikimedia.org/wiki/File:James%20Skoufis.jpg"
  },
  "43": {
   "name": "Jake Ashby",
