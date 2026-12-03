@@ -2018,7 +2018,9 @@
         "name": "Subcommittee on Early Childhood Education",
         "role": ""
       }
-    ]
+    ],
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kayla%20Santosuosso%202026.jpeg?width=360",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Kayla%20Santosuosso%202026.jpeg"
   },
   "48": {
     "name": "Inna Vernikov",
@@ -2182,6 +2184,8 @@
     "birth": {
       "date": "1984-01-01",
       "precision": 9
-    }
+    },
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/New%20York%20City%20officials%20sign%20proclamation%20supporting%20Sail4th%20America%E2%80%99s%20250th%20celebration%20Frank%20Morano%20%28cropped%29.jpg?width=360",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:New%20York%20City%20officials%20sign%20proclamation%20supporting%20Sail4th%20America%E2%80%99s%20250th%20celebration%20Frank%20Morano%20%28cropped%29.jpg"
   }
 }
