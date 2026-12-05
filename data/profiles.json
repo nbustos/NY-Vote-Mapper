@@ -1989,6 +1989,10 @@
         "role": ""
       }
     ],
+    "birth": {
+      "date": "1965-04-26",
+      "precision": 11
+    },
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes%20Narcisse%2C%202016.jpg?width=360",
     "photoPage": "https://commons.wikimedia.org/wiki/File:Mercedes%20Narcisse%2C%202016.jpg"
   },
